@@ -1,0 +1,99 @@
+{
+  "createdBy": "Original SoloPool Node 22 + original lockfile",
+  "schema": [
+    {
+      "type": "table",
+      "name": "address_settings_entity",
+      "tbl_name": "address_settings_entity",
+      "sql": "CREATE TABLE \"address_settings_entity\" (\"deletedAt\" datetime, \"createdAt\" datetime NOT NULL DEFAULT (datetime('now')), \"updatedAt\" datetime NOT NULL DEFAULT (datetime('now')), \"address\" varchar(62) PRIMARY KEY NOT NULL, \"shares\" integer NOT NULL DEFAULT (0), \"bestDifficulty\" real NOT NULL DEFAULT (0), \"bestDifficultyUserAgent\" varchar)"
+    },
+    {
+      "type": "table",
+      "name": "blocks_entity",
+      "tbl_name": "blocks_entity",
+      "sql": "CREATE TABLE \"blocks_entity\" (\"deletedAt\" datetime, \"createdAt\" datetime NOT NULL DEFAULT (datetime('now')), \"updatedAt\" datetime NOT NULL DEFAULT (datetime('now')), \"id\" integer PRIMARY KEY AUTOINCREMENT NOT NULL, \"height\" integer NOT NULL, \"minerAddress\" varchar(62) NOT NULL, \"worker\" varchar NOT NULL, \"sessionId\" varchar(16) NOT NULL, \"blockData\" varchar NOT NULL, \"hash\" varchar, \"confirmations\" integer NOT NULL DEFAULT (0), \"status\" varchar NOT NULL DEFAULT ('accepted'), \"rewardSatoshis\" integer)"
+    },
+    {
+      "type": "table",
+      "name": "client_entity",
+      "tbl_name": "client_entity",
+      "sql": "CREATE TABLE \"client_entity\" (\"deletedAt\" datetime, \"createdAt\" datetime NOT NULL DEFAULT (datetime('now')), \"updatedAt\" datetime NOT NULL DEFAULT (datetime('now')), \"address\" varchar(62) NOT NULL, \"clientName\" varchar(64) NOT NULL, \"sessionId\" varchar(16) NOT NULL, \"userAgent\" varchar(128), \"startTime\" datetime NOT NULL, \"bestDifficulty\" real NOT NULL DEFAULT (0), \"hashRate\" integer NOT NULL DEFAULT (0), PRIMARY KEY (\"address\", \"clientName\", \"sessionId\")) WITHOUT ROWID"
+    },
+    {
+      "type": "table",
+      "name": "client_statistics_entity",
+      "tbl_name": "client_statistics_entity",
+      "sql": "CREATE TABLE \"client_statistics_entity\" (\"deletedAt\" datetime, \"createdAt\" datetime NOT NULL DEFAULT (datetime('now')), \"updatedAt\" datetime NOT NULL DEFAULT (datetime('now')), \"id\" integer PRIMARY KEY AUTOINCREMENT NOT NULL, \"address\" varchar(62) NOT NULL, \"clientName\" varchar NOT NULL, \"sessionId\" varchar(16) NOT NULL, \"time\" integer NOT NULL, \"shares\" real NOT NULL, \"acceptedCount\" integer NOT NULL DEFAULT (0))"
+    },
+    {
+      "type": "index",
+      "name": "IDX_5b38d02abcd76df0c3b6695a21",
+      "tbl_name": "client_statistics_entity",
+      "sql": "CREATE INDEX \"IDX_5b38d02abcd76df0c3b6695a21\" ON \"client_statistics_entity\" (\"address\", \"clientName\", \"sessionId\", \"time\") "
+    },
+    {
+      "type": "index",
+      "name": "IDX_7d081302c6f984f26f81caa5cc",
+      "tbl_name": "client_statistics_entity",
+      "sql": "CREATE INDEX \"IDX_7d081302c6f984f26f81caa5cc\" ON \"client_statistics_entity\" (\"time\") "
+    }
+  ],
+  "rows": {
+    "address_settings_entity": [
+      {
+        "deletedAt": null,
+        "createdAt": "2026-11-27 05:04:48",
+        "updatedAt": "2026-11-27 05:04:48",
+        "address": "migration-miner",
+        "shares": 100,
+        "bestDifficulty": 4321,
+        "bestDifficultyUserAgent": "migration/1"
+      }
+    ],
+    "blocks_entity": [
+      {
+        "deletedAt": null,
+        "createdAt": "2026-11-27 05:04:48",
+        "updatedAt": "2026-11-27 05:04:48",
+        "id": 1,
+        "height": 123,
+        "minerAddress": "migration-miner",
+        "worker": "legacy-rig",
+        "sessionId": "legacy01",
+        "blockData": "migration-preserves-opaque-block-bytes",
+        "hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "confirmations": 1,
+        "status": "active",
+        "rewardSatoshis": 5000000000
+      }
+    ],
+    "client_entity": [
+      {
+        "deletedAt": null,
+        "createdAt": "2026-11-27 05:04:48",
+        "updatedAt": "2026-11-27 05:04:48",
+        "address": "migration-miner",
+        "clientName": "legacy-rig",
+        "sessionId": "legacy01",
+        "userAgent": "migration/1",
+        "startTime": "2026-11-01 00:00:00.000",
+        "bestDifficulty": 4321,
+        "hashRate": 12345
+      }
+    ],
+    "client_statistics_entity": [
+      {
+        "deletedAt": null,
+        "createdAt": "2026-11-27 05:04:48",
+        "updatedAt": "2026-11-27 05:04:48",
+        "id": 1,
+        "address": "migration-miner",
+        "clientName": "legacy-rig",
+        "sessionId": "legacy01",
+        "time": 1793491200000,
+        "shares": 100,
+        "acceptedCount": 4
+      }
+    ]
+  }
+}

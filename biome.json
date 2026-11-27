@@ -1,0 +1,57 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "files": {
+    "includes": ["src/**", "packages/shared/src/**", "ui/src/**"]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "javascript": {
+    "parser": {
+      "unsafeParameterDecoratorsEnabled": true
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["src/**/*.spec.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noExplicitAny": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/ORM/blocks/blocks.service.ts",
+        "src/app.controller.ts",
+        "src/controllers/client/client.controller.ts",
+        "src/controllers/health.controller.ts",
+        "src/models/validators/bitcoin-address.validator.ts",
+        "src/services/app.service.ts",
+        "src/services/bitcoin-block-submit.service.ts",
+        "src/services/bitcoin-p2p-fast.service.ts",
+        "src/services/bitcoin-p2p-peer-manager.service.ts",
+        "src/services/bitcoin-rpc.service.ts",
+        "src/services/stratum-v1-jobs.service.ts",
+        "src/services/stratum-v1.service.ts"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "useImportType": "off"
+          }
+        }
+      }
+    }
+  ]
+}

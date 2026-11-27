@@ -1,0 +1,105 @@
+# compiled output
+/dist
+/node_modules
+/ui/node_modules
+/ui/dist
+/ui/.angular
+**/node_modules/
+/packages/*/dist/
+/ui/out-tsc/
+/DB/
+/artifacts/
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.env
+/config.json
+/config.local*.json
+settings.json
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+#DB
+**.sqlite**
+
+#https
+**.pem
+
+# Nested build outputs, test outputs and caches
+**/dist/
+**/build/
+**/coverage/
+**/.nyc_output/
+**/.angular/
+**/.cache/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+**/test-results/
+**/test-reports/
+**/playwright-report/
+
+# Generated audit, regression and benchmark results
+/docs/*-audit.json
+/docs/*-results*.json
+/docs/benchmark-*.json
+
+# Local environment overrides and Windows metadata
+.env.*
+!.env.example
+Thumbs.db
+
+# Local tooling, diagnostics and temporary output
+**/artifacts/
+**/.npm/
+**/.pnpm-store/
+**/.yarn/cache/
+**/.turbo/
+**/.parcel-cache/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/out-tsc/
+**/tmp/
+**/temp/
+**/.eslintcache
+**/.stylelintcache
+*.lcov
+*.prof
+*.cpuprofile
+*.heapprofile
+*.heapsnapshot
+/secrets/
+*.key
+
+.test-dist

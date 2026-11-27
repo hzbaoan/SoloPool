@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Solo Pool</title>
+  <desc id="desc">A gold S formed from two linked blocks, with a single bright block above.</desc>
+  <rect width="128" height="128" rx="30" fill="#101923"/>
+  <path d="M33 31h50v17H47v12h34a15 15 0 0 1 15 15v21H33V79h46V67H47a14 14 0 0 1-14-14Z" fill="#F5AD42"/>
+  <rect x="88" y="22" width="18" height="18" rx="4" fill="#FFF0D2"/>
+  <path d="M47 107h34" stroke="#72D4CE" stroke-width="4" stroke-linecap="round"/>
+</svg>

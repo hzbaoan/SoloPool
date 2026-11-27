@@ -1,0 +1,19 @@
+{
+  "name": "@solo-pool/shared",
+  "version": "0.0.1",
+  "private": true,
+  "description": "API contracts and platform-independent logic shared by Solo Pool",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node ../../node_modules/typescript/bin/tsc -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "node --test test/validation.test.cjs"
+  },
+  "dependencies": {
+    "bitcoin-address-validation": "4.0.0"
+  }
+}

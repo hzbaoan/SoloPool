@@ -1,0 +1,7 @@
+.chart path.chart-average{stroke:#f5ba52;stroke-dasharray:6 4}
+.chart-point{fill:#69aaff}
+.chart-average-point{fill:#f5ba52}
+.chart-legend{display:flex;justify-content:center;gap:24px;color:#b6c4d8;font-size:.85rem}
+.chart-legend span{display:flex;align-items:center;gap:8px}
+.chart-legend i{display:inline-block;width:20px;border-top:2px solid #69aaff}
+.chart-legend i.legend-average{border-color:#f5ba52;border-top-style:dashed}
